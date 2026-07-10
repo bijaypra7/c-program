@@ -1,0 +1,27 @@
+#include<stdio.h>
+int main()
+{
+int u , r, p;
+printf("enter unit consumed");
+scanf("%d",&u);
+if (u<20)
+{
+p=100;
+}
+else if (u>20&&u<100)
+{
+	r=u-20;
+	p=100+(r*5);
+}
+else if (u>100&&u<250)
+{
+	r= u-100;
+	p= 100+80*5+(r*7);
+}
+else 
+{
+	r=u-250;
+	p=100+80*5+150*7+(r*10);
+}
+printf("total amount to be paid is %d",p);
+}
