@@ -1,28 +1,102 @@
+Switch Case Programs
+1.	Simple calculator
 #include <stdio.h>
 int main() {
-    int choice, tickets, price, total;
-    printf("===== Bus Ticket Booking =====\n");
+    int a, b;
+    char op;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+    printf("/n Enter operator (+, -, *, /): ");
+    scanf(" %c", &op);
+    switch(op) {
+        case '+':
+            printf("Sum = %d", a + b);
+            break;
+        case '-':
+            printf("Difference = %d", a - b);
+            break;
+        case '*':
+            printf("Product = %d", a * b);
+            break;
+        case '/':
+            printf("Quotient = %.2f", (float)a / b);
+            break;
+        default:
+            printf("Invalid Operator");
+    }
+    return 0;
+}
+ 
+2.	Days of week
+#include <stdio.h>
+int main() {
+    int day;
+    printf("Enter day number (1-7): ");
+    scanf("%d", &day);
+    switch(day) {
+        case 1: printf("Sunday"); break;
+        case 2: printf("Monday"); break;
+        case 3: printf("Tuesday"); break;
+        case 4: printf("Wednesday"); break;
+        case 5: printf("Thursday"); break;
+        case 6: printf("Friday"); break;
+        case 7: printf("Saturday"); break;
+        default: printf("Invalid Day");
+    }
+    return 0;
+}
+ 
+3.	 Destination and price
+#include <stdio.h>
+int main() {
+    int choice;
+    printf("Choose Destination\n");
     printf("1. Kathmandu\n");
     printf("2. Pokhara\n");
+    printf("3. Butwal\n");
+    printf("4. Chitwan\n");
     printf("Enter your choice: ");
     scanf("%d", &choice);
-    printf("Enter number of tickets: ");
-    scanf("%d", &tickets);
-    if (choice == 1) {
-        printf("\nDestination : Kathmandu\n");
-        price = 1200;
-        total = price * tickets;
+    switch(choice) {
+        case 1:
+            printf("Ticket Price = Rs. 1200");
+            break;
+        case 2:
+            printf("Ticket Price = Rs. 1500");
+            break;
+        case 3:
+            printf("Ticket Price = Rs. 500");
+            break;
+        case 4:
+            printf("Ticket Price = Rs. 800");
+            break;
+        default:
+            printf("Invalid Destination");
     }
-    else if (choice == 2) {
-        printf("\nDestination : Pokhara\n");
-        price = 1500;
-        total = price * tickets;
+    return 0;
+}
+
+4.	Vowel consonant using switch
+#include <stdio.h>
+int main() {
+    char ch;
+    printf("Enter an alphabet: ");
+    scanf(" %c", &ch);
+    switch(ch) {
+        case 'A':
+        case 'E':
+        case 'I':
+        case 'O':
+        case 'U':
+        case 'a':
+        case 'e':
+        case 'i':
+        case 'o':
+        case 'u':
+            printf("Vowel");
+            break;
+        default:
+            printf("Consonant");
     }
-    else {
-        printf("Invalid Destination!");
-     }
-    printf("Ticket Price   : Rs. %d\n", price);
-    printf("No. of Tickets : %d\n", tickets);
-    printf("Total Price    : Rs. %d\n", total);
     return 0;
 }
