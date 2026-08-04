@@ -1,102 +1,24 @@
-Switch Case Programs
-1.	Simple calculator
-#include <stdio.h>
-int main() {
-    int a, b;
-    char op;
-    printf("Enter two numbers: ");
-    scanf("%d %d", &a, &b);
-    printf("/n Enter operator (+, -, *, /): ");
-    scanf(" %c", &op);
-    switch(op) {
-        case '+':
-            printf("Sum = %d", a + b);
-            break;
-        case '-':
-            printf("Difference = %d", a - b);
-            break;
-        case '*':
-            printf("Product = %d", a * b);
-            break;
-        case '/':
-            printf("Quotient = %.2f", (float)a / b);
-            break;
-        default:
-            printf("Invalid Operator");
-    }
-    return 0;
+#include<stdio.h>
+int main()
+{
+	int i,n;
+	printf("enter a number");
+	scanf("%d",&n);
+	if (n>=2)
+	{
+	for(i=2;i<=(n/2);i++){
+		if (n%i==0){
+		printf("%d is composite",n);
+		break;
+		}	
+	else {
+		printf("%d is prime",n);
+			break;
+		}
 }
- 
-2.	Days of week
-#include <stdio.h>
-int main() {
-    int day;
-    printf("Enter day number (1-7): ");
-    scanf("%d", &day);
-    switch(day) {
-        case 1: printf("Sunday"); break;
-        case 2: printf("Monday"); break;
-        case 3: printf("Tuesday"); break;
-        case 4: printf("Wednesday"); break;
-        case 5: printf("Thursday"); break;
-        case 6: printf("Friday"); break;
-        case 7: printf("Saturday"); break;
-        default: printf("Invalid Day");
-    }
-    return 0;
-}
- 
-3.	 Destination and price
-#include <stdio.h>
-int main() {
-    int choice;
-    printf("Choose Destination\n");
-    printf("1. Kathmandu\n");
-    printf("2. Pokhara\n");
-    printf("3. Butwal\n");
-    printf("4. Chitwan\n");
-    printf("Enter your choice: ");
-    scanf("%d", &choice);
-    switch(choice) {
-        case 1:
-            printf("Ticket Price = Rs. 1200");
-            break;
-        case 2:
-            printf("Ticket Price = Rs. 1500");
-            break;
-        case 3:
-            printf("Ticket Price = Rs. 500");
-            break;
-        case 4:
-            printf("Ticket Price = Rs. 800");
-            break;
-        default:
-            printf("Invalid Destination");
-    }
-    return 0;
-}
-
-4.	Vowel consonant using switch
-#include <stdio.h>
-int main() {
-    char ch;
-    printf("Enter an alphabet: ");
-    scanf(" %c", &ch);
-    switch(ch) {
-        case 'A':
-        case 'E':
-        case 'I':
-        case 'O':
-        case 'U':
-        case 'a':
-        case 'e':
-        case 'i':
-        case 'o':
-        case 'u':
-            printf("Vowel");
-            break;
-        default:
-            printf("Consonant");
-    }
-    return 0;
+	}
+	else{
+		printf(" neither prime nor composite");
+	}
+	
 }
