@@ -1,24 +1,25 @@
 #include<stdio.h>
 int main()
 {
-	int i,n;
+	int i,n,c=0;
 	printf("enter a number");
 	scanf("%d",&n);
-	if (n>=2)
-	{
-	for(i=2;i<=(n/2);i++){
-		if (n%i==0){
-		printf("%d is composite",n);
-		break;
-		}	
-	else {
-		printf("%d is prime",n);
-			break;
-		}
-}
+for(i=1;i<n;i++)
+{
+	if (n%i==0){
+		c++;
 	}
-	else{
-		printf(" neither prime nor composite");
-	}
-	
 }
+if (c<2)
+{
+	printf("neither prime nor composite");
+}
+else if (c==2)
+{
+	printf("prime number");
+}
+else{
+	printf("composite number");
+}
+}
+
